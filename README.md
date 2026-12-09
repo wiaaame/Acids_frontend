@@ -12,8 +12,7 @@
 └── readme.md
 ```
 
-Фронтенд находится в корне текущего репозитория: `src/`, `public/`, `scripts/`,
-`screenshots/`, `vite.config.ts`.
+Фронтенд находится в корне текущего репозитория: `src/`, `public/`, `scripts/`, `vite.config.ts`.
 
 ## Стек
 
